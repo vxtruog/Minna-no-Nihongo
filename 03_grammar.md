@@ -1258,14 +1258,35 @@ N + __について__ + V。 （Làm gì đó liên quan đến N）
   
 </table>
 
+# 16. Ý chí, ý định
+V + ましょう。  (Đề nghị cùng làm một việc)
+
+V + ましょうか。(Để tôi làm V cho nhé/Hãy cùng làm nhé)
+
+V thể ý chí + と思っています。(Định làm gì đó)
+```
+- Chủ ngữ của câu là ngôi thứ nhất, khả năng xảy ra không cao lắm
+- V thể ý chí + と思います。: ý định xuất hiện ngay tại thời điểm nói.
+- V thể ý chí + と思っています。: ý định xuất hiện từ trước đó và kéo dài đến hiện tại.
+```
+
+Vる/Vない + つもりです。(Dự định làm gì/không làm gì)
+```
+- Dự định được quyết định chắc chắn từ trước. (ý chí mạnh hơn ようと 思っています。)
+- Chủ ngữ của câu là ngôi thứ nhất.
+- Không dùng với ý định hàng ngày.
+```
+
+Vる/Nの + 予定です。(Dự định, kế hoạch làm gì)
+```
+- Quyết định mang tính chắc chắn cao.
+- Dùng để nói cả với kế hoạch đã được lên của công ty, tổ chức.
+```
+
 # 7. Mẫu câu giao tiếp với động từ
 Từ để hỏi + __も__ +　__Vません__。(không __ gì cả)
 
 V + ませんか。  (mời/rủ ai đó cùng làm một việc)
-
-V + ましょう。  (đề nghị cùng làm một việc)
-
-V + ましょうか。(để tôi làm V cho nhé/hãy cùng làm nhé)
 
 __もう__ + Vましたか。(đã làm V chưa)
 ```
@@ -1409,27 +1430,6 @@ Vて しまいました (Đã lỡ V mất rồi)
 どこかで (ở đâu đó làm hành động nào đó)
 
 どこかに (ở đâu đó có cái gì đó)
-
-# 30. Thể ý chí
-Vようと + 思っています。(Định làm gì đó)
-```
-- Chủ ngữ của câu là ngôi thứ nhất.
-- Vようと + 思います。: ý định xuất hiện ngay tại thời điểm nói.
-- Vようと + 思っています。: ý định xuất hiện từ trước đó và kéo dài đến hiện tại.
-```
-
-Vる/Vない + つもりです。(Dự định làm gì/không làm gì)
-```
-- Dự định được quyết định chắc chắn từ trước. (ý chí mạnh hơn ようと 思っています。)
-- Chủ ngữ của câu là ngôi thứ nhất.
-- Không dùng với ý định hàng ngày.
-```
-
-Vる/Nの + 予定です。(Dự định, kế hoạch làm gì)
-```
-- Quyết định mang tính chắc chắn cao.
-- Dùng để nói cả với kế hoạch đã được lên của công ty, tổ chức.
-```
 
 # 31. Khuyên nhủ
 Vた/Vない + ほうがいいです。(Nên/Không nên làm V)

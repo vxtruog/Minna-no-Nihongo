@@ -1125,6 +1125,8 @@ Vなくて もいいです。(Không cần làm V)
 
 TTT + んですが、từ để hỏi + Vたらいいですか。(vì ... nên làm thế nào thì tốt?, xin lời khuyên)
 
+Vた/Vない + ほうがいいです。(Nên/Không nên làm V)
+
 # 14. Nghĩ rằng, phỏng đoán
 ## 14.1. Nghĩ rằng
 N + に + ついて + どう  おもいますか。(Bạn nghĩ như thế nào về vấn đề N?)
@@ -1430,9 +1432,6 @@ Vて しまいました (Đã lỡ V mất rồi)
 どこかで (ở đâu đó làm hành động nào đó)
 
 どこかに (ở đâu đó có cái gì đó)
-
-# 31. Khuyên nhủ
-Vた/Vない + ほうがいいです。(Nên/Không nên làm V)
 
 # 32. 
 Thể mệnh lệnh: dùng để bắt buộc ai đó phải thực hiện hành vi nào đó.

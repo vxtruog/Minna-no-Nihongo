@@ -1285,6 +1285,10 @@ Vる/Nの + 予定です。(Dự định, kế hoạch làm gì)
 - Dùng để nói cả với kế hoạch đã được lên của công ty, tổ chức.
 ```
 
+Vる/Vない + ようにします。(cố gắng, nỗ lực làm gì đó theo chiều hướng tốt lên)
+
+Vる/Vない + ようにしてください。(hãy cố gắng làm/không làm gì đó, yêu cầu ai đó thực hiện việc gì đó, nhưng không cần phải ở thời điểm nói)
+
 # 7. Mẫu câu giao tiếp với động từ
 Từ để hỏi + __も__ +　__Vません__。(không __ gì cả)
 
@@ -1453,11 +1457,6 @@ Thể cấm chỉ: Vる + な. dùng để ra lệnh cho ai đó không được
 "Câu"/TTT + と伝いて いました。(Ai đó đã nói là ...)
 
 Thể thông thường + そうです。(Nghe nói là ...)
-
-# 36. 
-Vる/Vない + ようにします。(cố gắng, nỗ lực làm gì đó theo chiều hướng tốt lên)
-
-Vる/Vない + ようにしてください。(hãy cố gắng làm/không làm gì đó, yêu cầu ai đó thực hiện việc gì đó, nhưng không cần phải ở thời điểm nói)
 
 # 37. Ứng dụng thể bị động
 N1 + は + N2 + に + V_thể bị động (N1 được/bị N2 tác động một hành động nào đó)

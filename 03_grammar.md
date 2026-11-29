@@ -1102,6 +1102,8 @@ V1て + __から__, V2ます。(Sau khi làm V1 thì làm V2, V1 phải hoàn th
 
 V1(bỏ ます）+ __ながら__, V2ます。(Vừa làm V1, vừa làm V2, V2 là hành động chính, cùng một chủ thể)
 
+Nの/Vる + 途中で (Trong lúc, khi đang làm V/ diễn ra N thì ...)
+
 # 13. Nghĩa vụ, lời khuyên, cấm đoán và cho phép
 (ぜひ) Vて ください。 (Hãy làm V nhé)
 
@@ -1481,8 +1483,6 @@ Vる + __のを__ + わすれました。(quên làm gì đó)
 Vる + __のを__ + 知っていました。(... có biết không)
 
 Thể thông thường + __のは__ + Nです。(cái việc/nơi nào đó thì là N)
-
-Nの/Vる + 途中で (Trong lúc, khi đang làm V/ diễn ra N thì ...)
 
 # 40. 
 Từ nghi vấn + Thể thông thường + __か__、～

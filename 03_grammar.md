@@ -1260,7 +1260,7 @@ N + __について__ + V。 （Làm gì đó liên quan đến N）
   
 </table>
 
-# 16. Ý chí, ý định
+# 16. Ý chí, ý định, cố gắng
 V + ましょう。  (Đề nghị cùng làm một việc)
 
 V + ましょうか。(Để tôi làm V cho nhé/Hãy cùng làm nhé)

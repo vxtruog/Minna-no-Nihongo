@@ -1016,6 +1016,20 @@ TTT + __し__, TTT + __し__, ...
       Càng ... càng ...<br>
     </td>
   </tr>
+
+  <tr>
+    <td>
+      Vる + 場合は, 。。。<br>
+      Vた + 場合は, 。。。<br>
+      Vない + 場合は, 。。。<br>
+      Aい + 場合は, 。。。<br>
+      Aな + 場合は, 。。。<br>
+      Nの + 場合は, 。。。<br>
+    </td>
+    <td>
+      Trong trường hợp/giả định, ...<br>
+    </td>
+  </tr>
   
 </table>
 
@@ -1517,9 +1531,6 @@ Dùng trong những trường hợp mang ý xấu, nằm ngoài mong đợi củ
 ```
 
 Nに + します。(Chọn, quyết định)
-
-# 45.
-Vる/Vた/Vない/Aい/Aな/Nの + 場合は (Trong trường hợp/giả định, ...)
 
 # 46.
 Vる + ところです。(Sắp sửa, chuẩn bị, ...)

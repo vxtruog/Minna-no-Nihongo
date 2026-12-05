@@ -1378,7 +1378,7 @@ N_tình huống + で + V。(Diễn ra việc gì đó trong tình huống N)
 
 N + でも + V。(Làm gì đó như N chẳng hạn)
 
-# 23. Bổ nghĩa
+# 23. Bổ nghĩa và danh từ hóa
 ## 23.1. Bổ nghĩa cho động từ
 Aい => Aく + V
 
@@ -1392,6 +1392,21 @@ Chủ ngữ trong mệnh đề bổ nghĩa sẽ đi với trợ từ が thay v�
 ```
 
 Vる + じかん/やくそく/ようじ (Thời gian/Cuộc hẹn/Việc bận làm gì đó)
+
+## 23.3. Danh từ hóa 
+Thể thông thường (だ -> な) + __のは__ + Nです。(cái việc/nơi nào đó thì là N)
+
+Vる + __のは__ + Aです。(cái việc làm V rất A, mang tính chất cảm xúc, tâm trạng, nguy hiểm)
+
+Vる + __のが__ + Aです。(cái việc làm V rất A, mang tính chất năng lực, yêu ghét)
+
+Vる + __のを__ + 忘れました。(quên làm gì đó)
+
+V thể thông thường + __のを__ + 知っていました。(cái việc ... bạn có biết không)
+
+└──── 知りませんでした。(không biết trước đó, đã biết sau khi được hỏi)
+
+└──── 知りません。(không biết trước đó, sau khi được hỏi cũng không biết)
 
 # 26. ～んです
 TTT + んですか。(Xác nhận thông tin, yêu cầu cung cấp thêm thông tin, giải thích lý do, giải thích tình trạng)
@@ -1486,17 +1501,6 @@ N1 + は + N2 + __によって__ + V_thể bị động (N1 do N2 làm V)
 N + から + つくります。(được làm từ (nguyên liệu) ...)
 
 N + で + つくります。(được làm bằng (vật liệu) ...)
-
-# 38. 
-Vる + __のは__ + Aです。(cái việc làm V rất A, mang tính chất cảm xúc, tâm trạng, nguy hiểm)
-
-Vる + __のが__ + Aです。(cái việc làm V rất A, mang tính chất năng lực, yêu ghét)
-
-Vる + __のを__ + わすれました。(quên làm gì đó)
-
-Vる + __のを__ + 知っていました。(... có biết không)
-
-Thể thông thường + __のは__ + Nです。(cái việc/nơi nào đó thì là N)
 
 # 40. 
 Từ nghi vấn + Thể thông thường + __か__、～

@@ -1566,6 +1566,15 @@ V_sai khiến て + いただけませんか。(Làm ơn cho phép tôi được
 |見ます(mimasu)|ご覧になります(goranninarimasu)|xem|
 |知っています(shitteimasu)|ごぞんじです|biết|
 
+## Cách dùng tôn kính ngữ
+- Động từ ở thể bị động có thể làm tôn kính ngữ (thường là động từ nhóm 2, có thể nhóm 1 hoặc 3)
+
+- お + V(I,II),bỏ ます + になります。(mức độ tôn kính cao hơn gạch đầu dòng 1, không dùng với động từ có một âm tiết)
+
+- Tôn kính ngữ đặc biệt (bảng trên)
+
+- お + V bỏ ます + ください (không dùng các động từ kính ngữ đặc biệt, ngoại trừ 召し上がります và ご覧になります)
+
 # 50. Khiêm nhường ngữ
 |Bình thường|Tôn kính|Nghĩa|
 |-|-|-|

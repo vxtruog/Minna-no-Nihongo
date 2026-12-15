@@ -1550,7 +1550,22 @@ Câu có chứa động từ thể sai khiến bắt buộc phải có 1 trợ t
 
 N_người + を (に) + V_sai khiến (Sai khiến, cho phép, gây ra)
 
-V_sai khiến て + いただけませんか。(Làm ơn cho phép tôi được ...) 
+V_sai khiến て + いただけませんか。(Làm ơn cho phép tôi được ...)
+
+# 49. Tôn kính ngữ
+|Bình thường|Tôn kính|Nghĩa|
+|-|-|-|
+|働きます(hatarakimasu)｜勤めます(tsutomemasu)|làm việc tại công ty|
+|ねます(nemasu)|休みます(yasumimasu)|ngủ, nghỉ ngơi|
+|座ります(suwarimasu)|掛けます(kakemasu)|ngồi|
+|立ちます(tachimasu)|過ごします(sugoshimasu)|trải qua|
+|います・行きます・来ます|いらっしゃいます|có, đi, đến|
+|食べます・飲みます|召し上がります(meshiagarimasu)|ăn, uống|
+|言います|おっしゃいます|nói|
+|します|なさいます|làm|
+|見ます(mimasu)|ご覧になります(goranninarimasu)|xem|
+|知っています(shitteimasu)|ごぞんじです|biết|
+
 
 # * Ngữ pháp bổ sung
 ## 1. Trợ từ

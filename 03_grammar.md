@@ -1566,6 +1566,24 @@ V_sai khiến て + いただけませんか。(Làm ơn cho phép tôi được
 |見ます(mimasu)|ご覧になります(goranninarimasu)|xem|
 |知っています(shitteimasu)|ごぞんじです|biết|
 
+# 50. Khiêm nhường ngữ
+|Bình thường|Tôn kính|Nghĩa|
+|-|-|-|
+|行きます・来ます|参ります(mairimasu)|đi, đến|
+|います|おります|ở, có|
+|食べます・飲みます・もらいます|いただきます|ăn, uống, nhận|
+|言います|もうします|nói|
+|します|いたします|làm|
+|見ます(mimasu)|はいけんします|xem, nhìn|
+|知ります|ぞんじです|biết|
+|聞きます・行きます|伺います(ukagaimasu)|hỏi, đến thăm|
+|あいます|お目にかかります|gặp|
+
+# 51. Thể lịch sự
+```
+あります - ございます - có
+です - でございます - là
+``` 
 
 # * Ngữ pháp bổ sung
 ## 1. Trợ từ
